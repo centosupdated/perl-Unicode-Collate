@@ -1,6 +1,6 @@
 Name:           perl-Unicode-Collate
 Version:        1.20
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Unicode Collation Algorithm
 # Collate/allkeys.txt:  Unicode (the file contains a link to
 #                       <http://www.unicode.org/terms_of_use.html>)
@@ -69,6 +69,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.20-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Fri Nov 03 2017 Petr Pisar <ppisar@redhat.com> - 1.20-1
 - 1.20 bump
 
